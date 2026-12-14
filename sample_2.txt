@@ -3,3 +3,5 @@ Hello!
 This is a sample file 2
 that is created using the github console 
 using this file to test git pull command
+i added a new line
+:
